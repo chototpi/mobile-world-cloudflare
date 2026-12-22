@@ -9,6 +9,11 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  env: {
+    NEXT_PUBLIC_MW_API:
+      process.env.NEXT_PUBLIC_MW_API ||
+      "https://api.ecopi.link/server/mw/api",
+  },
 }
 
 export default nextConfig
