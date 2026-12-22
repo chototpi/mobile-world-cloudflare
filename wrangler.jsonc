@@ -1,11 +1,21 @@
+
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "mobile-world-cloudflare",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-12-21",
   "compatibility_flags": ["nodejs_compat"],
-  "assets": {"directory": ".open-next/assets", "binding": "ASSETS"},
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
   "workers_dev": true,
   "preview_urls": true,
-  "observability": {"enabled": true}
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "NEXT_PUBLIC_MW_API": "https://api.ecopi.link/server/mw/api"
+  }
 }
+
